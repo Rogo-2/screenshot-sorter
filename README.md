@@ -1,4 +1,4 @@
-# Screenshot Location
+# Screenshot Sorter
 
 A lightweight client-side Fabric mod that lets you choose **where your Minecraft screenshots are saved**, with optional automatic subfolders per server or world.
 
@@ -15,12 +15,12 @@ A lightweight client-side Fabric mod that lets you choose **where your Minecraft
 
 | Command | What it does |
 |---|---|
-| `/screenshotlocation` | Show current settings |
-| `/screenshotlocation set <path>` | Set the screenshot folder, e.g. `D:\Pictures\Minecraft` |
-| `/screenshotlocation reset` | Go back to the default `.minecraft/screenshots` folder |
-| `/screenshotlocation subfolders <true\|false>` | Turn per-server/world subfolders on or off |
-| `/screenshotlocation toggle` | Turn the mod on or off |
-| `/screenshotlocation open` | Get a clickable link to the folder |
+| `/screenshotsorter` | Show current settings |
+| `/screenshotsorter set <path>` | Set the screenshot folder, e.g. `D:\Pictures\Minecraft` |
+| `/screenshotsorter reset` | Go back to the default `.minecraft/screenshots` folder |
+| `/screenshotsorter subfolders <true\|false>` | Turn per-server/world subfolders on or off |
+| `/screenshotsorter toggle` | Turn the mod on or off |
+| `/screenshotsorter open` | Get a clickable link to the folder |
 
 ## Requirements
 
@@ -31,7 +31,7 @@ A lightweight client-side Fabric mod that lets you choose **where your Minecraft
 
 ## Notes
 
-- Settings are stored in `config/screenshot-location.json`.
+- Settings are stored in `config/screenshot-sorter.json`.
 - **Dawn Client users:** Dawn's [Open] button and screenshot gallery only look in Dawn's own folder, so they won't find screenshots after this mod moves them. Your screenshots are still saved, just in your chosen folder.
 
 ## License

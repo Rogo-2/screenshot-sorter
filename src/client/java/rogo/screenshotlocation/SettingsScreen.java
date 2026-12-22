@@ -34,7 +34,7 @@ public class SettingsScreen extends Screen {
     private @Nullable Component errorText;
 
     public SettingsScreen(Screen lastScreen) {
-        super(Component.literal("Screenshot Location"));
+        super(Component.literal("Screenshot Sorter"));
         this.lastScreen = lastScreen;
         ModConfig config = ModConfig.get();
         this.pendingEnabled = config.enabled;

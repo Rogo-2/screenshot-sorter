@@ -22,7 +22,7 @@ public class NativeImageMixin {
             at = @At("HEAD"),
             argsOnly = true
     )
-    private Path screenshotlocation$redirectScreenshot(Path file) {
+    private Path screenshotsorter$redirectScreenshot(Path file) {
         return ScreenshotSaver.redirectIfScreenshot(file);
     }
 }

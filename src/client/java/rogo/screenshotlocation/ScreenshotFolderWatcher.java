@@ -31,7 +31,7 @@ public final class ScreenshotFolderWatcher {
 
     public static synchronized void start() {
         if (thread != null) return;
-        thread = new Thread(ScreenshotFolderWatcher::run, "Screenshot Location folder watcher");
+        thread = new Thread(ScreenshotFolderWatcher::run, "Screenshot Sorter folder watcher");
         thread.setDaemon(true); // never keeps the game from closing
         thread.start();
     }

@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "package": "rogo.screenshotlocation.mixin.client",
+    "compatibilityLevel": "JAVA_25",
+    "client": [
+       "ScreenshotMixin",
+       "NativeImageMixin"
+    ],
+    "injectors": {
+       "defaultRequire": 1
+    },
+    "overwrites": {
+       "requireAnnotations": true
+    }
+}

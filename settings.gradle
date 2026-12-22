@@ -9,4 +9,4 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = 'screenshot-location'
+rootProject.name = "screenshot-sorter"

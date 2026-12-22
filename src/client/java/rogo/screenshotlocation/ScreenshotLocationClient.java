@@ -18,7 +18,7 @@ import static net.fabricmc.fabric.api.client.command.v2.ClientCommands.argument;
 import static net.fabricmc.fabric.api.client.command.v2.ClientCommands.literal;
 
 public class ScreenshotLocationClient implements ClientModInitializer {
-    public static final String MOD_ID = "screenshot-location";
+    public static final String MOD_ID = "screenshot-sorter";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     @Override
@@ -27,17 +27,17 @@ public class ScreenshotLocationClient implements ClientModInitializer {
         ScreenshotFolderWatcher.start();
 
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> dispatcher.register(
-                literal("screenshotlocation")
-                        // /screenshotlocation  -> show current settings
+                literal("screenshotsorter")
+                        // /screenshotsorter  -> show current settings
                         .executes(ctx -> showStatus(ctx.getSource()))
 
-                        // /screenshotlocation set <path>
+                        // /screenshotsorter set <path>
                         .then(literal("set")
                                 .then(argument("path", StringArgumentType.greedyString())
                                         .executes(ctx -> setFolder(ctx.getSource(),
                                                 StringArgumentType.getString(ctx, "path")))))
 
-                        // /screenshotlocation reset  -> back to vanilla folder
+                        // /screenshotsorter reset  -> back to vanilla folder
                         .then(literal("reset")
                                 .executes(ctx -> {
                                     ModConfig.get().folder = "";
@@ -46,7 +46,7 @@ public class ScreenshotLocationClient implements ClientModInitializer {
                                     return 1;
                                 }))
 
-                        // /screenshotlocation subfolders <true|false>
+                        // /screenshotsorter subfolders <true|false>
                         .then(literal("subfolders")
                                 .then(argument("enabled", BoolArgumentType.bool())
                                         .executes(ctx -> {
@@ -58,18 +58,18 @@ public class ScreenshotLocationClient implements ClientModInitializer {
                                             return 1;
                                         })))
 
-                        // /screenshotlocation toggle  -> turn the mod on/off
+                        // /screenshotsorter toggle  -> turn the mod on/off
                         .then(literal("toggle")
                                 .executes(ctx -> {
                                     ModConfig config = ModConfig.get();
                                     config.enabled = !config.enabled;
                                     ModConfig.save();
                                     ctx.getSource().sendFeedback(Component.literal(
-                                            "Screenshot Location: " + (config.enabled ? "ON" : "OFF")));
+                                            "Screenshot Sorter: " + (config.enabled ? "ON" : "OFF")));
                                     return 1;
                                 }))
 
-                        // /screenshotlocation open  -> clickable link to the folder
+                        // /screenshotsorter open  -> clickable link to the folder
                         .then(literal("open")
                                 .executes(ctx -> {
                                     File dir = currentFolder();
@@ -109,7 +109,7 @@ public class ScreenshotLocationClient implements ClientModInitializer {
 
     private static int showStatus(FabricClientCommandSource source) {
         ModConfig config = ModConfig.get();
-        source.sendFeedback(Component.literal("Screenshot Location").withStyle(ChatFormatting.GOLD));
+        source.sendFeedback(Component.literal("Screenshot Sorter").withStyle(ChatFormatting.GOLD));
         source.sendFeedback(Component.literal("Enabled: " + (config.enabled ? "yes" : "no")));
         source.sendFeedback(Component.literal("Folder: ").append(folderLink(currentFolder())));
         source.sendFeedback(Component.literal("Per-server/world subfolders: " + (config.perWorldSubfolders ? "on" : "off")));

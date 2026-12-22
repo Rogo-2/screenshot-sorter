@@ -11,11 +11,11 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 
 /**
- * Settings, stored in .minecraft/config/screenshot-location.json
+ * Settings, stored in .minecraft/config/screenshot-sorter.json
  */
 public class ModConfig {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
-    private static final Path PATH = FabricLoader.getInstance().getConfigDir().resolve("screenshot-location.json");
+    private static final Path PATH = FabricLoader.getInstance().getConfigDir().resolve("screenshot-sorter.json");
     private static ModConfig instance;
 
     /** Turn the whole mod on or off. */

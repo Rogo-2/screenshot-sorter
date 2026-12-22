@@ -1,41 +1,44 @@
 {
-	"schemaVersion": 1,
-	"id": "screenshot-location",
-	"version": "${version}",
-	"name": "Screenshot Location",
-	"description": "Choose where your screenshots are saved, with optional subfolders per server or world.",
-	"authors": [
-		"Rogo"
-	],
-	"contact": {},
-	"license": "MIT",
-	"icon": "assets/screenshot-location/icon.png",
-	"environment": "client",
-	"entrypoints": {
-		"main": [
-			"rogo.screenshotlocation.ScreenshotLocation"
-		],
-		"client": [
-			"rogo.screenshotlocation.ScreenshotLocationClient"
-		],
-		"modmenu": [
-			"rogo.screenshotlocation.ModMenuIntegration"
-		]
-	},
-	"mixins": [
-		"screenshot-location.mixins.json",
-		{
-			"config": "screenshot-location.client.mixins.json",
-			"environment": "client"
-		}
-	],
-	"depends": {
-		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4.1",
-		"java": ">=25",
-		"fabric-api": "*"
-	},
-	"suggests": {
-		"modmenu": "*"
-	}
+    "schemaVersion": 1,
+    "id": "screenshot-sorter",
+    "version": "${version}",
+    "name": "Screenshot Sorter",
+    "description": "Choose where your screenshots are saved, with optional subfolders per server or world.",
+    "authors": [
+       "Rogo"
+    ],
+    "contact": {
+       "homepage": "https://modrinth.com/mod/screenshot-sorter",
+       "sources": "https://github.com/Rogo-2/screenshot-sorter",
+       "issues": "https://github.com/Rogo-2/screenshot-sorter/issues"
+    },
+    "license": "MIT",
+    "icon": "assets/screenshot-sorter/icon.png",
+    "environment": "client",
+    "entrypoints": {
+       "main": [
+          "rogo.screenshotlocation.ScreenshotLocation"
+       ],
+       "client": [
+          "rogo.screenshotlocation.ScreenshotLocationClient"
+       ],
+       "modmenu": [
+          "rogo.screenshotlocation.ModMenuIntegration"
+       ]
+    },
+    "mixins": [
+       {
+          "config": "screenshot-sorter.client.mixins.json",
+          "environment": "client"
+       }
+    ],
+    "depends": {
+       "fabricloader": ">=0.20.1",
+       "minecraft": "~26.4.1",
+       "java": ">=25",
+       "fabric-api": "*"
+    },
+    "suggests": {
+       "modmenu": "*"
+    }
 }

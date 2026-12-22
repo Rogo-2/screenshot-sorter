@@ -26,7 +26,7 @@ public class ScreenshotMixin {
             at = @At("HEAD"),
             cancellable = true
     )
-    private static void screenshotlocation$customFolder(File workDir, @Nullable String forceName, RenderTarget target,
+    private static void screenshotsorter$customFolder(File workDir, @Nullable String forceName, RenderTarget target,
                                                         int downscaleFactor, Consumer<Component> callback, CallbackInfo ci) {
         // forceName is used for special screenshots (like panoramas) - leave those alone
         if (forceName != null) return;

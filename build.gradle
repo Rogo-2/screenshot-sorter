@@ -14,7 +14,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"screenshot-location" {
+		"screenshot-sorter" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}
