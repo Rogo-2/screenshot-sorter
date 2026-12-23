@@ -37,3 +37,9 @@ A lightweight client-side Fabric mod that lets you choose **where your Minecraft
 ## License
 
 [MIT](LICENSE) © Rogo
+
+---
+
+*Built with AI-assisted coding. Designed, tested and maintained by Rogo.*
+
+For bugs or suggestions, DM me on Discord: **Rogo_2**
